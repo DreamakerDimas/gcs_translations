@@ -653,7 +653,7 @@ k:"%s could not quit, so the update was discarded. It will be offered again the 
 v:"Не вдалося завершити %s, тому оновлення відхилено. Його буде запропоновано знову під час наступної перевірки оновлень."
 
 k:"%s cut, per fragment"
-v:"%s cut, за уламок"
+v:"%s cut, за осколок"
 
 k:"%s days"
 v:"Днів: %s"
@@ -1587,7 +1587,7 @@ k:"Airbag (DR 10)"
 v:"Подушка безпеки (СУ 10)"
 
 k:"Airburst (posture does not protect against the fragments)"
-v:"Повітряний вибух (поза не захищає від уламків)"
+v:"Повітряний вибух (поза не захищає від осколків)"
 
 k:"All %s"
 v:"Усі: %s"
@@ -1682,7 +1682,7 @@ v:"Додається походження. Випадковий вибір за
 v:"вік, день народження, зріст, вагу, очі, волосся, шкіру та домінуючу руку персонажа новими значеннями."
 
 k:"An armor divisor on the explosive applies to neither its collateral damage nor its fragments."
-v:"Дільник броні вибухівки не застосовується ні до побічних ушкоджень, ні до уламків."
+v:"Дільник броні вибухівки не застосовується ні до побічних ушкоджень, ні до осколків."
 
 k:"An attack that misses an area scatters; the Scatter calculator works out how far."
 v:"Атака, що не влучила в область, відхиляється; калькулятор «Розкид» визначає, наскільки далеко."
@@ -1697,7 +1697,7 @@ k:"An explosion set off inside the target is worked out as an attack on the vita
 v:"Вибух усередині цілі рахується як атака в життєво важливі органи з модифікатором поранення ×3 і без жодної СУ."
 
 k:"An explosive that lists no fragmentation still throws whatever it was sitting on: 1d-4 for ordinary earth, up to 1d for loose scrap."
-v:"Вибухівка, для якої не вказано уламків, усе одно розкидає те, на чому лежала: 1d-4 для звичайної землі, до 1d для брухту."
+v:"Вибухівка, для якої не вказано осколків, усе одно розкидає те, на чому лежала: 1d-4 для звичайної землі, до 1d для брухту."
 
 k:"An ID for the hit location"
 v:"ID зони влучання"
@@ -2821,7 +2821,7 @@ k:"Crawling or lying down (-2; -4 from a ground burst)"
 v:"Повзе або лежить (-2; -4 від вибуху на землі)"
 
 k:"Crawling or lying down with the blast at ground level, the target shows only half of its torso, and the fragments cannot hit its groin, legs or feet, nor its neck, eyes or face if its head is down: reroll those hit locations (BX551)."
-v:"Коли ціль повзе або лежить, а вибух стався на рівні землі, відкрита лише половина її тулуба, і уламки не можуть влучити їй у пах, ноги чи стопи, а якщо голову опущено — також у шию, очі чи обличчя: перекидайте такі зони влучання (BX551)."
+v:"Коли ціль повзе або лежить, а вибух стався на рівні землі, відкрита лише половина її тулуба, і осколки не можуть влучити їй у пах, ноги чи стопи, а якщо голову опущено — також у шию, очі чи обличчя: перекидайте такі зони влучання (BX551)."
 
 k:"Created"
 v:"Створено"
@@ -3894,7 +3894,7 @@ k:"Fonts…"
 v:"Шрифти…"
 
 k:"For every %d points by which the fragmentation roll succeeds, one more fragment hits. Roll the hit location of each fragment separately. The only defense against them is diving away (Dodge and Drop, BX377)."
-v:"За кожні %d од. успіху кидка уламків влучає ще один уламок. Зону влучання кожного уламка кидайте окремо. Єдиний захист від них — пірнути вбік (Ухилення з падінням, BX377)."
+v:"За кожні %d од. успіху кидка осколків влучає ще один осколок. Зону влучання кожного осколка кидайте окремо. Єдиний захист від них — пірнути вбік (Ухилення з падінням, BX377)."
 
 k:"For Giants"
 v:"Для велетнів"
@@ -3945,28 +3945,28 @@ k:"FR%d"
 v:"КЧ%d"
 
 k:"Fragment damage:"
-v:"Ушкодження уламків:"
+v:"Ушкодження осколків:"
 
 k:"Fragmentation"
-v:"Уламки"
+v:"Осколки"
 
 k:"Fragmentation Armor Divisor"
-v:"Дільник Броні уламків"
+v:"Дільник Броні осколків"
 
 k:"Fragmentation Base Damage"
-v:"Базове ушкодження уламків"
+v:"Базове ушкодження осколків"
 
 k:"fragmentation dice, e.g. 2d (blank for none)"
-v:"кубики уламків, напр. 2d (порожньо — немає)"
+v:"кубики осколків, напр. 2d (порожньо — немає)"
 
 k:"Fragmentation radius:"
-v:"Радіус уламків:"
+v:"Радіус осколків:"
 
 k:"Fragmentation Type"
-v:"Тип уламків"
+v:"Тип осколків"
 
 k:"Fragments hit:"
-v:"Влучило уламків:"
+v:"Влучило осколків:"
 
 k:"Frequency of Appearance"
 v:"Частота Появи"
@@ -4521,10 +4521,10 @@ k:"Hot (+1 FP per hour)"
 v:"Спекотно (+1 ОВ за годину)"
 
 k:"Hot fragments (white phosphorus)"
-v:"Розпечені уламки (білий фосфор)"
+v:"Розпечені осколки (білий фосфор)"
 
 k:"Hot fragments (white phosphorus) each inflict 1d(0.2) burning every 10 seconds for one minute as well."
-v:"Розпечені уламки (білий фосфор) також завдають 1d(0.2) опікаючих ушкоджень кожні 10 секунд протягом хвилини."
+v:"Розпечені осколки (білий фосфор) також завдають 1d(0.2) опікаючих ушкоджень кожні 10 секунд протягом хвилини."
 
 k:"Hot, in plate armor, an overcoat, etc. (+2 FP per hour)"
 v:"Спекотно, у латах, пальті тощо (+2 ОВ за годину)"
@@ -4641,7 +4641,7 @@ k:"In a vacuum there is no terminal velocity (BX431)."
 v:"У вакуумі немає граничної швидкості (BX431)."
 
 k:"In an airburst the fragments come from above, so posture does not protect against them and only overhead cover does."
-v:"Під час повітряного вибуху уламки летять згори, тож поза від них не захищає, лише укриття над головою."
+v:"Під час повітряного вибуху осколки летять згори, тож поза від них не захищає, лише укриття над головою."
 
 k:"In Chamber"
 v:"У патроннику"
@@ -10011,13 +10011,13 @@ k:"weapon damage type"
 v:"тип ушкодження зброї"
 
 k:"weapon fragmentation armor divisor"
-v:"дільник броні уламків зброї"
+v:"дільник броні осколків зброї"
 
 k:"weapon fragmentation damage type"
-v:"тип ушкодження уламків зброї"
+v:"тип ушкодження осколків зброї"
 
 k:"weapon fragmentation dice"
-v:"кубики уламків зброї"
+v:"кубики осколків зброї"
 
 k:"Weapon Master (Sword)"
 v:"Weapon Master (Sword)"
